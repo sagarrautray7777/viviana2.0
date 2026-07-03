@@ -1,0 +1,10 @@
+{
+  // Cloudflare Worker serving the Team Viviana 2.0 static site.
+  // Deploy with:  npx wrangler deploy
+  "name": "viviana2",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  }
+}

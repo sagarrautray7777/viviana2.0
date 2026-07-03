@@ -2,3 +2,7 @@
 Thumbs.db
 node_modules/
 *.log
+
+# build artifacts / duplicates (not needed for GitHub Pages root serving)
+*.zip
+public/
